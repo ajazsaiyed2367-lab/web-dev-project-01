@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Aezaz Online Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Aezaz Online Store</h1>
+
+  <div id="main">
+    <div id="product-section">
+      <h2>Products</h2>
+      <div id="product-list"></div>
+    </div>
+
+    <div id="cart-section">
+      <h2>Cart</h2>
+      <div id="cart-body"><p>Your cart is empty.</p></div>
+      <div id="cart-totals"></div>
+    </div>
+  </div>
+
+  <div id="form-section">
+    <h2>Customer Info</h2>
+    <p id="cart-error" class="error"></p>
+
+    <div class="field"><label>Full Name</label><input id="fullname" /><span class="error" id="err-fullname"></span></div>
+    <div class="field"><label>Email</label><input id="email" /><span class="error" id="err-email"></span></div>
+    <div class="field"><label>Phone</label><input id="phone" /><span class="error" id="err-phone"></span></div>
+    <div class="field"><label>Address</label><input id="address" /><span class="error" id="err-address"></span></div>
+    <div class="field"><label>City</label><input id="city" /><span class="error" id="err-city"></span></div>
+    <div class="field">
+      <label>Province</label>
+      <select id="province">
+        <option value="">-- Select --</option>
+        <option>AB</option><option>BC</option><option>MB</option><option>NB</option>
+        <option>NL</option><option>NS</option><option>ON</option><option>PE</option>
+        <option>QC</option><option>SK</option><option>NT</option><option>NU</option><option>YT</option>
+      </select>
+      <span class="error" id="err-province"></span>
+    </div>
+    <div class="field"><label>Postal Code</label><input id="postal" placeholder="A1A 1A1" /><span class="error" id="err-postal"></span></div>
+
+    <button onclick="checkout()">Checkout</button>
+  </div>
+
+  <div id="receipt" style="display:none">
+    <h2>Receipt</h2>
+    <div id="receipt-body"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
